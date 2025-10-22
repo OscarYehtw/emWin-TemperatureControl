@@ -1,0 +1,17 @@
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Source/APPW_MainTask.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Source/Generated/Resource.h
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Source/Generated/Resource.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Source/Generated/APPWConf.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Source/Generated/ID_SCREEN_TEMP_CTRL.h
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Source/Generated/ID_SCREEN_TEMP_CTRL.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Source/CustomCode/ID_SCREEN_TEMP_CTRL_Slots.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Resource/Image/SeggerLogo_80x40.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Resource/Image/ButtonRound_48x21.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Resource/Image/ButtonRoundPressed_48x21.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Resource/Image/GradientRound_124x124.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Resource/Image/KNOB_106x106.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Resource/Image/GreenGlowMarker_16x9.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Resource/Font/NettoOT_24_Normal_EXT_AA4.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Resource/Font/Roboto_16_Normal_EXT_AA4.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Resource/Font/Roboto_24_Normal_EXT_AA4.c
+C:/Users/oscar/AppData/Local/AppWizard/Workspace/TemperatureControl/Resource/Text/APPW_Language_0.c
